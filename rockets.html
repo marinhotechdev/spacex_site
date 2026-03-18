@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frota SpaceX - Galáxia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="secondary-page">
+
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html">GALÁX / IA</a></div>
+            <ul>
+                <li><a href="index.html#inicio">Início</a></li>
+                <li><a href="artemis.html">Artemis</a></li>
+                <li><a href="marte.html">Marte</a></li>
+                <li><a href="rockets.html">Foguetes</a></li>
+                <li><a href="index.html" class="btn-outline">Voltar</a></li>
+            </ul>starship-hi.webp
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="details-hero">
+            <h1>Nossos Foguetes</h1>
+            <p>Selecione um veículo para ver especificações detalhadas.</p>
+        </section>
+
+        <section class="rocket-hub">
+            <div class="rocket-card">
+                <img src="images/falcon9.jpg" alt="Falcon 9">
+                <div class="card-content">
+                    <h3>Falcon 9</h3>
+                    <p>Confiabilidade orbital e primeiro estágio reutilizável.</p>
+                    <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                        <a href="falcon9.html" class="btn-primary">Detalhes</a>
+                        <a href="view-falcon9.html" class="btn-outline" style="padding:0.8rem 1rem;">Alta Res</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rocket-card">
+                <img src="images/falconheavy.jpg" alt="Falcon Heavy">
+                <div class="card-content">
+                    <h3>Falcon Heavy</h3>
+                    <p>O foguete operacional mais potente em atividade.</p>
+                    <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                        <a href="falconheavy.html" class="btn-primary">Detalhes</a>
+                        <a href="view-falconheavy.html" class="btn-outline" style="padding:0.8rem 1rem;">Alta Res</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rocket-card">
+                <img src="images/starship.webp" alt="Starship">
+                <div class="card-content">
+                    <h3>Starship</h3>
+                    <p>O futuro multiplanetário da humanidade.</p>
+                    <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                        <a href="starship.html" class="btn-primary">Detalhes</a>
+                        <a href="view-starship.html" class="btn-outline" style="padding:0.8rem 1rem;">Alta Res</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <style>
+        .rocket-hub {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .rocket-card {
+            background: var(--secondary-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .rocket-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent-color);
+        }
+
+        .rocket-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 2rem;
+        }
+
+        .card-content h3 {
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .card-content p {
+            margin-bottom: 1.5rem;
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+    </style>
+
+    <footer>
+        <p>&copy; 2026 Galáx / IA todos os direitos reservados</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,400 @@
+:root {
+    --bg-color: #050505;
+    --accent-color: #ffffff;
+    --text-color: #e0e0e0;
+    --overlay-color: rgba(0, 0, 0, 0.6);
+    --secondary-bg: #0f0f0f;
+    --primary-font: 'Outfit', sans-serif;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--primary-font);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Header & Nav */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 700;
+    letter-spacing: 4px;
+    font-size: 1.5rem;
+    color: var(--accent-color);
+}
+
+.logo a {
+    text-decoration: none;
+    color: inherit;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: var(--transition);
+}
+
+nav ul a:hover {
+    color: var(--accent-color);
+}
+
+.btn-primary {
+    background: var(--accent-color);
+    color: var(--bg-color) !important;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+.btn-primary:hover {
+    filter: brightness(0.9);
+}
+
+.btn-outline {
+    border: 1px solid var(--accent-color);
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(var(--overlay-color), var(--overlay-color)),
+        url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=2000');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    text-transform: uppercase;
+    letter-spacing: 10px;
+    margin-bottom: 1rem;
+}
+
+.hero h1 span {
+    font-weight: 300;
+    block-size: inline-block;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    opacity: 0.8;
+}
+
+.scroll-down {
+    color: var(--accent-color);
+    text-decoration: none;
+    border: 1px solid var(--accent-color);
+    padding: 1rem 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: var(--transition);
+}
+
+.scroll-down:hover {
+    background: var(--accent-color);
+    color: var(--bg-color);
+}
+
+/* Common Sections */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 6rem 1.5rem;
+}
+
+.content-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+    padding-bottom: 1rem;
+}
+
+.content-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 2px;
+    background: var(--accent-color);
+}
+
+.alternate-bg {
+    background-color: var(--secondary-bg);
+}
+
+.mission-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    margin: 3rem 0;
+}
+
+.mission-details ul,
+.mission-details ol {
+    padding-left: 1.5rem;
+    margin-top: 1rem;
+}
+
+.mission-details li {
+    margin-bottom: 0.8rem;
+}
+
+.img-container {
+    margin-top: 4rem;
+    text-align: center;
+}
+
+.main-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.img-caption {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    opacity: 0.6;
+}
+
+/* Tables */
+.table-container {
+    overflow-x: auto;
+    margin: 3rem 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.03);
+}
+
+th,
+td {
+    padding: 1.5rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+th {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+tbody tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Links and CTA */
+.cta-box {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 2rem;
+    border-left: 4px solid var(--accent-color);
+}
+
+.cta-box a {
+    color: var(--accent-color);
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 1rem;
+    border-bottom: 1px solid transparent;
+    transition: var(--transition);
+}
+
+.cta-box a:hover {
+    border-bottom: 1px solid var(--accent-color);
+}
+
+.link-internal {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: var(--transition);
+}
+
+.link-internal:hover {
+    opacity: 0.8;
+}
+
+/* Secondary Page Styles */
+.secondary-page nav ul a {
+    color: #888;
+}
+
+.secondary-page nav ul a:hover {
+    color: #fff;
+}
+
+.details-hero {
+    text-align: center;
+    padding-top: 8rem;
+}
+
+.rocket-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    margin-top: 4rem;
+}
+
+.rounded-img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.margin-top {
+    margin-top: 3rem;
+}
+
+/* Footer */
+footer {
+    padding: 4rem 2rem;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    opacity: 0.5;
+    font-size: 0.8rem;
+}
+
+/* High Res View Page */
+.hi-res-view {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: #000;
+}
+
+.fullscreen-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: zoomEffect 20s infinite alternate;
+}
+
+@keyframes zoomEffect {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.1);
+    }
+}
+
+.nav-overlay {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    display: flex;
+    gap: 1rem;
+    z-index: 100;
+}
+
+.btn-nav {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+    color: #fff;
+    text-decoration: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: var(--transition);
+}
+
+.btn-nav:hover {
+    background: #fff;
+    color: #000;
+}
+
+.img-info-panel {
+    position: absolute;
+    bottom: 3rem;
+    left: 3rem;
+    max-width: 500px;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.8), transparent);
+    padding: 2rem;
+    border-left: 3px solid var(--accent-color);
+}
+
+.img-info-panel h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.img-info-panel p {
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+    .nav-overlay {
+        flex-direction: column;
+        left: 1rem;
+        top: 1rem;
+    }
+
+    .img-info-panel {
+        left: 1rem;
+        bottom: 1rem;
+        right: 1rem;
+    }
+}

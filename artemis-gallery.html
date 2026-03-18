@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria Artemis - AstroExplora</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="secondary-page">
+
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html">ASTROEXPLORA</a></div>
+            <ul>
+                <li><a href="index.html#inicio">Início</a></li>
+                <li><a href="artemis.html">Artemis</a></li>
+                <li><a href="rockets.html">Foguetes</a></li>
+                <li><a href="artemis.html" class="btn-outline">Voltar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="details-hero">
+            <h1>Galeria Artemis</h1>
+            <p>Imagens em alta resolução dos gigantes que nos levarão de volta à Lua.</p>
+        </section>
+
+        <section class="gallery-grid">
+            <div class="gallery-item">
+                <img src="images/falcon9.jpg" alt="Falcon 9" class="hi-res-img">
+                <div class="caption">
+                    <h3>Space Launch System (SLS)</h3>
+                    <p>O foguete mais potente da NASA em sua configuração inicial.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/starship.jpg" alt="Starship" class="hi-res-img">
+                <div class="caption">
+                    <h3>Starship HLS</h3>
+                    <p>O lander da SpaceX que realizará o pouso tripulado em Artemis III.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1600"
+                    alt="Terra vista da Lua" class="hi-res-img">
+                <div class="caption">
+                    <h3>Horizonte Lunar</h3>
+                    <p>A visão que aguarda a próxima geração de astronautas.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <style>
+        .gallery-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 4rem;
+            margin-top: 4rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .hi-res-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover .hi-res-img {
+            transform: scale(1.02);
+        }
+
+        .gallery-item .caption {
+            padding: 2rem;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+
+    <footer>
+        <p>&copy; 2026 Galáx / IA todos os direitos reservados</p>
+    </footer>
+
+</body>
+
+</html>
